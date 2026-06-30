@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Embedded builder folders
+portfolio-builder-backend/
+portfolio-builder-frontend/
+
